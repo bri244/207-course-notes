@@ -21,7 +21,7 @@ hide empty members
 abstract class Vehicle {
   # make : String
   + Vehicle(make : String)
-  + maxSpeed() : int
+  + maxSpeed() {abstract} : int
 }
 interface Chargeable {
   + charge() : void
@@ -39,7 +39,7 @@ class ElectricCar {
 }
 
 Vehicle <|-- Car
-Vehicle <|-- ElectricCar
+Car <|-- ElectricCar
 Chargeable <|.. ElectricCar
 
 ' TODO: add "abstract class Vehicle", "class Car", and "class ElectricCar"
