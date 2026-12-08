@@ -15,6 +15,7 @@ class NumberTriangleTest {
   @Test
   void retrieveTreeBasic() throws IOException {
     NumberTriangle mt = NumberTriangle.loadTriangle("input_tree.txt");
+    System.out.println("Root of the triangle: " + mt.left.getRoot());
     assertEquals(47, mt.retrieve("lr"));
   }
 
